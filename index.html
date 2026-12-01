@@ -9,6 +9,8 @@
     body { margin: 0; padding: 2rem 1rem; }
     main { max-width: 70rem; margin: auto; }
     h1 { font-size: clamp(2rem, 5vw, 3rem); margin-bottom: .5rem; }
+    label { display: block; margin-top: 1.5rem; margin-bottom: .5rem; }
+    input { box-sizing: border-box; max-width: 100%; padding: .6rem; font: inherit; }
     .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1rem; margin-top: 2rem; }
     article { background: #1c2d4d; border: 1px solid #536a91; border-radius: 1rem; padding: 1.25rem; }
     h2 { margin-top: 0; }
@@ -23,6 +25,9 @@
   <main>
     <h1>Карманное небо</h1>
     <p>Знакомимся с созвездиями — небольшими участками звёздного неба.</p>
+    <label for="search">Поиск созвездия по названию</label>
+    <input id="search" type="search">
+    <p id="no-results" role="status" hidden>Созвездия не найдены.</p>
     <div class="cards">
       <article>
         <h2>Большая Медведица</h2>
@@ -50,5 +55,20 @@
       </article>
     </div>
   </main>
+  <script>
+    const search = document.querySelector('#search');
+    const cards = document.querySelectorAll('.cards article');
+    const noResults = document.querySelector('#no-results');
+
+    search.addEventListener('input', () => {
+      const query = search.value.trim().toLocaleLowerCase('ru');
+      let matches = 0;
+      cards.forEach(card => {
+        card.hidden = !card.querySelector('h2').textContent.toLocaleLowerCase('ru').includes(query);
+        if (!card.hidden) matches++;
+      });
+      noResults.hidden = matches > 0;
+    });
+  </script>
 </body>
 </html>
