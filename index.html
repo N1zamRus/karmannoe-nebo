@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Карманное небо</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #101a30; color: #f5f7ff; }
+    body { margin: 0; padding: 2rem 1rem; }
+    main { max-width: 70rem; margin: auto; }
+    h1 { font-size: clamp(2rem, 5vw, 3rem); margin-bottom: .5rem; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1rem; margin-top: 2rem; }
+    article { background: #1c2d4d; border: 1px solid #536a91; border-radius: 1rem; padding: 1.25rem; }
+    h2 { margin-top: 0; }
+    figure { margin: 1.5rem 0 0; }
+    svg { display: block; width: 100%; height: 9rem; }
+    svg polyline { fill: none; stroke: #9dbbef; stroke-width: 1.5; }
+    svg circle { fill: #fff3bd; }
+    figcaption { margin-top: .5rem; color: #e0e8fa; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Карманное небо</h1>
+    <p>Знакомимся с созвездиями — небольшими участками звёздного неба.</p>
+    <div class="cards">
+      <article>
+        <h2>Большая Медведица</h2>
+        <p>Известна семью яркими звёздами, которые образуют знакомый силуэт Большого ковша.</p>
+        <figure>
+          <svg viewBox="0 0 200 100" aria-hidden="true"><polyline points="15,20 45,32 72,45 120,35 160,40 155,75 120,72 120,35"/><circle cx="15" cy="20" r="3"/><circle cx="45" cy="32" r="3"/><circle cx="72" cy="45" r="3"/><circle cx="120" cy="35" r="3"/><circle cx="160" cy="40" r="3"/><circle cx="155" cy="75" r="3"/><circle cx="120" cy="72" r="3"/></svg>
+          <figcaption>Условная схема звёзд — не карта неба.</figcaption>
+        </figure>
+      </article>
+      <article>
+        <h2>Орион</h2>
+        <p>Легко узнаётся по трём ярким звёздам, расположенным в ряд: это пояс Ориона.</p>
+        <figure>
+          <svg viewBox="0 0 200 100" aria-hidden="true"><polyline points="55,12 75,48 135,10 115,47 145,85 75,48 48,85"/><circle cx="55" cy="12" r="3"/><circle cx="135" cy="10" r="3"/><circle cx="75" cy="48" r="3"/><circle cx="95" cy="47" r="3"/><circle cx="115" cy="47" r="3"/><circle cx="48" cy="85" r="3"/><circle cx="145" cy="85" r="3"/></svg>
+          <figcaption>Условная схема звёзд — не карта неба.</figcaption>
+        </figure>
+      </article>
+      <article>
+        <h2>Кассиопея</h2>
+        <p>Пять ярких звёзд созвездия образуют узнаваемую ломаную линию.</p>
+        <figure>
+          <svg viewBox="0 0 200 100" aria-hidden="true"><polyline points="15,25 55,75 95,35 135,70 185,20"/><circle cx="15" cy="25" r="3"/><circle cx="55" cy="75" r="3"/><circle cx="95" cy="35" r="3"/><circle cx="135" cy="70" r="3"/><circle cx="185" cy="20" r="3"/></svg>
+          <figcaption>Условная схема звёзд — не карта неба.</figcaption>
+        </figure>
+      </article>
+    </div>
+  </main>
+</body>
+</html>
